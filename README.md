@@ -39,11 +39,15 @@ The architecture uses pipelining to divide the arithmetic computation into seque
 - Verilog-based RTL design.
 - Functional verification using a Verilog testbench.
 
-## Architecture
+## Pipelined Arthimetic Unit Architecture
 
 The design accepts three input operands (A, B and C) along with a valid input signal.
 
 The arithmetic datapath performs multiplication and addition through registered pipeline stages. The output validity signal indicates when the corresponding output data is valid.
+## Architecture Diagram
+
+![Pipelined Arithmetic Processing Unit Architecture](<img width="987" height="294" alt="APU_Architecture" src="https://github.com/user-attachments/assets/9da703ea-8571-4764-bf19-b0e73c411d1d" />
+)
 
 **Operation:**
 
